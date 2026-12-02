@@ -1,11 +1,10 @@
 import json
-from asyncio import graph
 from collections import defaultdict
-from neo4j import GraphDatabase
-import random
+'''from neo4j import GraphDatabase
+import random'''
 
-URI = "neo4j://127.0.0.1:7687"
-AUTH = ("neo4j", "12345678")
+'''URI = "neo4j://127.0.0.1:7687"
+AUTH = ("neo4j", "12345678")'''
 
 with open("munich_metro.json", "r") as jsonfile:
     data = json.load(jsonfile)
@@ -17,9 +16,7 @@ for name, stations in data.items():
         graph[a].append(b)
         graph[b].append(a)
 
-startstation = random.choice(list(graph.keys()))
-endstation = random.choice(list(graph.keys()))
-print(f"Von {startstation} zu {endstation}")
+
 
 
 
