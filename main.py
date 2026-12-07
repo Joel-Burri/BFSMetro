@@ -1,21 +1,9 @@
-import json
-from collections import defaultdict
+
 '''from neo4j import GraphDatabase
 import random'''
 
 '''URI = "neo4j://127.0.0.1:7687"
 AUTH = ("neo4j", "12345678")'''
-
-with open("munich_metro.json", "r") as jsonfile:
-    data = json.load(jsonfile)
-
-graph = defaultdict(list)
-
-for name, stations in data.items():
-    for a, b in zip(stations, stations[1:]):
-        graph[a].append(b)
-        graph[b].append(a)
-
 
 
 
