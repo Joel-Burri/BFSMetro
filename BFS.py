@@ -1,23 +1,28 @@
-from crategraph import graph
 import random
 from collections import defaultdict
 from operator import is_not
 from functools import partial
+from crategraph import graph
 
 startstation = random.choice(list(graph.keys()))
 endstation = random.choice(list(graph.keys()))
 print(f"Von {startstation} zu {endstation}")
 
-queue = []
-visited = []
-before = defaultdict()
 
 
-def bfs(visited,graph,node):
-    visited.append(node)
-    queue.append(node)
-    print(node) 
-    print(type(node)) 
+# visited, graph, startstation
+def bfs(graph,a,b):
+    
+    queue = []
+    visited = []
+    before = defaultdict()
+
+    visited.append(a)
+    queue.append(a)
+    print(a) 
+    print(type(a)) 
+    endstation = b
+    startstation = a
     while queue:
         
         m = queue.pop(0)
@@ -31,12 +36,19 @@ def bfs(visited,graph,node):
         #print(queue)
         if m == endstation:
             queue.clear()
-            
+    path = []                   
 
-                
-        
+    path.append(endstation)
+    while path[-1] != startstation:
+        p = before.get(path[-1])
+        path.append(p)
 
-bfs(visited, graph, startstation)
+    path.reverse()
+    #path = list(filter(partial(is_not, None), path))
+    print(path)
+    return path
+
+'''bfs(visited, graph, startstation)
 
 #print(before)
 
@@ -49,6 +61,4 @@ while path[-1] != startstation:
 
 path.reverse()
 #path = list(filter(partial(is_not, None), path))
-print(path)    
-
-
+print(path)'''
