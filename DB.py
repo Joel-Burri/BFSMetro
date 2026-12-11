@@ -31,5 +31,4 @@ def checkgraph(startstation, endstation):
         MATCH p = shortestPath((a)-[*]-(b))
         RETURN [n IN nodes(p) | n.name] AS route, length(p) AS hops""",
         database_="metro")
-    print(result)
     return result   

@@ -7,11 +7,13 @@ import random
 
 #gengraph()
 
-startstation = random.choice(list(graph.keys()))
-endstation = random.choice(list(graph.keys()))
 
 
-for i in range(1):
+
+for i in range(500):
+    startstation = random.choice(list(graph.keys()))
+    endstation = random.choice(list(graph.keys()))
+    print (startstation, endstation)
     result = checkgraph(startstation, endstation)
     path = bfs(graph,startstation,endstation)
     route = result.records[0]["route"]
@@ -19,5 +21,7 @@ for i in range(1):
     print(path)
     if route == path:
         print("true")
+    elif len(route) == len(path):
+        print("also true but different way")
     else: 
         print("shitcode")

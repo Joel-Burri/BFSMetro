@@ -45,7 +45,6 @@ def bfs(graph,a,b):
 
     path.reverse()
     #path = list(filter(partial(is_not, None), path))
-    print(path)
     return path
 
 '''bfs(visited, graph, startstation)
