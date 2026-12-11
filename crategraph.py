@@ -7,13 +7,7 @@ with open("munich_metro.json", "r") as jsonfile:
 
 
 
-graph: defaultdict[station, list[any]] = defaultdict(list)
-
-for key, stops in data.items():
-    i = 0
-    for stat in stops:
-        
-   
+graph = defaultdict(list)
 
 for line, stations in data.items():
     for a, b in zip(stations, stations[1:]):
