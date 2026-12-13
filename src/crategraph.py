@@ -1,8 +1,8 @@
 import json
 from collections import defaultdict
-from Station import station
 
-with open("munich_metro.json", "r") as jsonfile:
+
+with open("../Data/munich_metro.json", "r") as jsonfile:
     data = json.load(jsonfile)
 
 
@@ -14,7 +14,6 @@ for line, stations in data.items():
         graph[a].append(b)
         graph[b].append(a)
 
-print(graph)
 
 '''for stations in list(graph.keys()):
     s = graph.pop(stations)
