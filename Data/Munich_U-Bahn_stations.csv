@@ -1,0 +1,97 @@
+name,mvv_name,mvv_number,global_id,latitude,longitude,lines,x,y
+Olympia-Einkaufszentrum,Olympia-Einkaufszentrum,360,de:09162:360,48.1819896,11.5295442,U1,299,473
+Georg-Brauchle-Ring,Georg-Brauchle-Ring,312,de:09162:312,48.1763949,11.5290861,U1,297,502
+Westfriedhof,Westfriedhof,200,de:09162:200,48.1693138,11.5284573,U1,295,538
+Gern,Gern,990,de:09162:990,48.1634961,11.5289783,U1,297,568
+Rotkreuzplatz,Rotkreuzplatz,190,de:09162:190,48.1529854,11.5335058,U1,312,621
+Maillingerstraße,Maillingerstraße,180,de:09162:180,48.1502585,11.5446180,U1,350,635
+Stiglmaierplatz,Stiglmaierplatz,170,de:09162:170,48.1471298,11.5587754,U1,398,651
+Hauptbahnhof,"Hauptbahnhof (S, U, Bus, Tram)",6,de:09162:6,48.1403145,11.5611200,U1 U2 U4 U5,406,686
+Sendlinger Tor,Sendlinger Tor,50,de:09162:50,48.1333004,11.5664021,U1 U2 U3 U6,424,722
+Fraunhoferstraße,Fraunhoferstraße,150,de:09162:150,48.1278863,11.5762027,U1 U2,458,749
+Kolumbusplatz,Kolumbusplatz,160,de:09162:160,48.1190774,11.5765172,U1 U2,459,794
+Candidplatz,Candidplatz,1180,de:09162:1180,48.1115027,11.5698337,U1,436,833
+Wettersteinplatz,Wettersteinplatz,1190,de:09162:1190,48.1091994,11.5747565,U1,453,845
+St.-Quirin-Platz,St.-Quirin-Platz,1200,de:09162:1200,48.1039567,11.5817903,U1,477,872
+Mangfallplatz,Mangfallplatz,1210,de:09162:1210,48.0978916,11.5809728,U1,474,903
+Feldmoching,Feldmoching,320,de:09162:320,48.2139165,11.5402791,U2,335,310
+Hasenbergl,Hasenbergl,790,de:09162:790,48.2132221,11.5563051,U2,390,314
+Dülferstraße,Dülferstraße,780,de:09162:780,48.2128211,11.5625124,U2,411,316
+Harthof,Harthof,770,de:09162:770,48.2048949,11.5681898,U2,430,356
+Am Hart,Am Hart,760,de:09162:760,48.1970094,11.5718100,U2,443,396
+Frankfurter Ring,Frankfurter Ring,750,de:09162:750,48.1874938,11.5726813,U2,446,445
+Milbertshofen,Milbertshofen,740,de:09162:740,48.1811630,11.5731215,U2,447,477
+Scheidplatz,Scheidplatz,400,de:09162:400,48.1714766,11.5726993,U2 U3,446,527
+Hohenzollernplatz,Hohenzollernplatz,140,de:09162:140,48.1611652,11.5679921,U2,430,580
+Josephsplatz,Josephsplatz,130,de:09162:130,48.1547773,11.5662764,U2,424,612
+Theresienstraße,Theresienstraße,120,de:09162:120,48.1512234,11.5642731,U2,417,630
+Königsplatz,Königsplatz,110,de:09162:110,48.1461768,11.5640126,U2,416,656
+Silberhornstraße,Silberhornstraße,1170,de:09162:1170,48.1151612,11.5794636,U2,469,814
+Untersbergstraße,Untersbergstraße,1160,de:09162:1160,48.1126362,11.5873778,U2,496,827
+Giesing,Giesing,1110,de:09162:1110,48.1108129,11.5946452,U2,521,837
+Karl-Preis-Platz,Karl-Preis-Platz,1070,de:09162:1070,48.1184598,11.6095213,U2,571,798
+Innsbrucker Ring,Innsbrucker Ring,1060,de:09162:1060,48.1204088,11.6191512,U2 U5,604,788
+Josephsburg,Josephsburg,1220,de:09162:1220,48.1269629,11.6344315,U2,656,754
+Kreillerstraße,Kreillerstraße,1230,de:09162:1230,48.1258536,11.6446993,U2,691,760
+Trudering,Trudering,920,de:09162:920,48.1255238,11.6633483,U2,755,762
+Moosfeld,Moosfeld,1240,de:09162:1240,48.1305065,11.6707594,U2,780,736
+Messestadt West,Messestadt West,1250,de:09162:1250,48.1334263,11.6897588,U2,845,721
+Messestadt Ost,Messestadt Ost,1260,de:09162:1260,48.1333604,11.7036288,U2,892,722
+Moosach,Moosach,300,de:09162:300,48.1804202,11.5073738,U3,223,481
+Moosacher St.-Martins-Platz,Moosacher St.-Martins-Platz,370,de:09162:370,48.1818039,11.5173092,U3,257,474
+Oberwiesenfeld,Oberwiesenfeld,380,de:09162:380,48.1861821,11.5457139,U3,354,452
+Olympiazentrum,Olympiazentrum,350,de:09162:350,48.1787071,11.5566734,U3,391,490
+Petuelring,Petuelring,340,de:09162:340,48.1754544,11.5665728,U3,425,507
+Bonner Platz,Bonner Platz,410,de:09162:410,48.1669113,11.5785384,U3,466,550
+Münchner Freiheit,Münchner Freiheit,500,de:09162:500,48.1618663,11.5862998,U3 U6,492,576
+Giselastraße,Giselastraße,80,de:09162:80,48.1571444,11.5849344,U3 U6,487,600
+Universität,Universität,70,de:09162:70,48.1490118,11.5805147,U3 U6,472,642
+Odeonsplatz,Odeonsplatz,60,de:09162:60,48.1429220,11.5777389,U3 U4 U5 U6,463,673
+Marienplatz,Marienplatz,2,de:09162:2,48.1364359,11.5776580,U3 U6,463,706
+Goetheplatz,Goetheplatz,40,de:09162:40,48.1295472,11.5584161,U3 U6,397,741
+Poccistraße,Poccistraße,30,de:09162:30,48.1250861,11.5496216,U3 U6,367,764
+Implerstraße,Implerstraße,1140,de:09162:1140,48.1193353,11.5483370,U3 U6,363,793
+Brudermühlstraße,Brudermühlstraße,1430,de:09162:1430,48.1121684,11.5487053,U3,364,830
+Thalkirchen,Thalkirchen (Tierpark),1440,de:09162:1440,48.1014132,11.5466212,U3,357,885
+Obersendling,Obersendling,1450,de:09162:1450,48.0984496,11.5380423,U3,328,900
+Aidenbachstraße,Aidenbachstraße,1460,de:09162:1460,48.0978496,11.5241364,U3,280,903
+Machtlfinger Straße,Machtlfinger Straße,1470,de:09162:1470,48.0981196,11.5134644,U3,244,901
+Forstenrieder Allee,Forstenrieder Allee,1480,de:09162:1480,48.0946938,11.4984715,U3,193,919
+Basler Straße,Basler Straße,1490,de:09162:1490,48.0905297,11.4902969,U3,165,940
+Fürstenried West,Fürstenried West,1500,de:09162:1500,48.0886156,11.4803974,U3,131,950
+Westendstraße,Westendstraße,260,de:09162:260,48.1343796,11.5226991,U4 U5,275,716
+Heimeranplatz,Heimeranplatz,1150,de:09162:1150,48.1333963,11.5334699,U4 U5,312,721
+Schwanthalerhöhe,Schwanthalerhöhe,250,de:09162:250,48.1334683,11.5397581,U4 U5,334,721
+Theresienwiese,Theresienwiese,240,de:09162:240,48.1356565,11.5522087,U4 U5,376,710
+Karlsplatz (Stachus),Karlsplatz (Stachus),1,de:09162:1,48.1393673,11.5653960,U4 U5,421,691
+Lehel,Lehel,590,de:09162:590,48.1396071,11.5885725,U4 U5,500,690
+Max-Weber-Platz,Max-Weber-Platz,580,de:09162:580,48.1356625,11.5978881,U4 U5,532,710
+Prinzregentenplatz,Prinzregentenplatz,570,de:09162:570,48.1393074,11.6069970,U4,563,691
+Böhmerwaldplatz,Böhmerwaldplatz,560,de:09162:560,48.1428741,11.6153693,U4,591,673
+Richard-Strauss-Straße,Richard-Strauss-Straße,680,de:09162:680,48.1488680,11.6163035,U4,594,642
+Arabellapark,Arabellapark,670,de:09162:670,48.1532790,11.6203819,U4,608,620
+Laimer Platz,Laimer Platz,280,de:09162:280,48.1354707,11.5029721,U5,208,711
+Friedenheimer Straße,Friedenheimer Straße,270,de:09162:270,48.1351289,11.5113713,U5,237,712
+Ostbahnhof,Ostbahnhof,5,de:09162:5,48.1281381,11.6040685,U5,553,748
+Michaelibad,Michaelibad,1050,de:09162:1050,48.1187836,11.6306047,U5,643,796
+Quiddestraße,Quiddestraße,1040,de:09162:1040,48.1091034,11.6464240,U5,697,845
+Neuperlach Zentrum,Neuperlach Zentrum,1030,de:09162:1030,48.1009753,11.6474302,U5,700,887
+Therese-Giehse-Allee,Therese-Giehse-Allee,1020,de:09162:1020,48.0954438,11.6433338,U5,686,915
+Neuperlach Süd,Neuperlach Süd,1010,de:09162:1010,48.0894977,11.6444208,U5,690,945
+Garching-Forschungszentrum,"Garching, Forschungszentrum",460,de:09184:460,48.2648614,11.6712265,U6,781,50
+Garching,Garching,490,de:09184:490,48.2494188,11.6525056,U6,718,129
+Garching-Hochbrück,Garching-Hochbrück,480,de:09184:480,48.2472294,11.6308293,U6,644,140
+Fröttmaning,Fröttmaning,470,de:09162:470,48.2107020,11.6183337,U6,601,327
+Kieferngarten,Kieferngarten,430,de:09162:430,48.2026677,11.6125126,U6,581,368
+Freimann,Freimann,420,de:09162:420,48.1923985,11.6145428,U6,588,420
+Studentenstadt,Studentenstadt,540,de:09162:540,48.1832893,11.6080301,U6,566,467
+Alte Heide,Alte Heide,530,de:09162:530,48.1794738,11.6039337,U6,552,486
+Nordfriedhof,Nordfriedhof,520,de:09162:520,48.1733996,11.5974030,U6,530,517
+Dietlindenstraße,Dietlindenstraße,510,de:09162:510,48.1666297,11.5903063,U6,506,552
+Harras,Harras,1130,de:09162:1130,48.1168765,11.5362097,U6,321,806
+Partnachplatz,Partnachplatz,1330,de:09162:1330,48.1165227,11.5265978,U6,289,807
+Westpark,Westpark,1340,de:09162:1340,48.1178720,11.5171205,U6,256,801
+Holzapfelkreuth,Holzapfelkreuth,1510,de:09162:1510,48.1163127,11.5024151,U6,206,809
+Haderner Stern,Haderner Stern,1520,de:09162:1520,48.1184118,11.4902519,U6,165,798
+Großhadern,Großhadern,1530,de:09162:1530,48.1155511,11.4772443,U6,121,812
+Klinikum Großhadern,Klinikum Großhadern,1540,de:09162:1540,48.1089715,11.4736151,U6,108,846

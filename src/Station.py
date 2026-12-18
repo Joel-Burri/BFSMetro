@@ -1,14 +1,8 @@
 class station:
 
-    def __init__(self, name):
+    def __init__(self, name, latitude,longitude, lines):
         self.name = name
-        '''self.neigbhours = []'''
+        self.y = latitude
+        self.x = longitude
         self.lines =[]
 
-    '''def add_neighobur(self, neighobour):
-        self.neighobours.append(neighobour)'''
-
-    def in_line(self, line):
-        self.lines.append(line)
-
-    
